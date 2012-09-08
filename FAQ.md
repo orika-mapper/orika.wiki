@@ -58,11 +58,11 @@ Simply enable DEBUG logging for "ma.glasnost.orika" logger; Orika uses the Slf4J
 ### Is Orika available in the maven-central repository?
 Yes.
 
-<dependency>
-  <groupId>ma.glasnost.orika</groupId>
+    <dependency>
+      <groupId>ma.glasnost.orika</groupId>
       <artifactId>orika-core</artifactId>
-   <version>1.2.0</version>
-</dependency>
+      <version>1.2.0</version>
+    </dependency>
 
 ### Can I map an object contained in a collection or map to a field, or vise-versa?
 Orika does not currently support this by default, but it can be achieved using a custom converter (by extending ma.glasnost.orika.CustomConverter or ma.glasnost.orika.converter.BidirectionalConverter).
@@ -85,16 +85,16 @@ An ObjectFactory? is used for constructing an instance of a particular destinati
 A Converter is used to completely take over the mapping process for a particular set of types.
 
 ### How can I debug Orika?
-To show debug logging information about the mappings used, generated, and the types resolved, set the "ma.glasnost.orika" package to DEBUG logging level.
+To show debug logging information about the mappings used, generated, and the types resolved, set the `ma.glasnost.orika` package to DEBUG logging level.
 
 To step-debug (in Eclipse or other IDE) into the actual generated classes, you'll first need to include the 'orika-eclipse-tools' jar in your project.
 
-   <dependency>
-      <groupId>ma.glasnost.orika</groupId>
-      <artifactId>orika-eclipse-tools</artifactId>
-      <version>1.2.0</version>
-      <scope>test</scope>
-    </dependency>
+      <dependency>
+        <groupId>ma.glasnost.orika</groupId>
+        <artifactId>orika-eclipse-tools</artifactId>
+        <version>1.2.0</version>
+        <scope>test</scope>
+      </dependency>
 Note that Orika makes use of Eclipse JDT independent of any containing Eclipse runtime environment
 
 ### We recommend including this at 'test' scope if using Maven. Then, you can enable use of the EclipseJdtCompilerStrategy?.class by setting the following system property value:
@@ -105,17 +105,17 @@ This will tell Orika to use EclipseJdt? to compile and format the generated mapp
 ### Can I use the EclipseJdt? compiler strategy in production?
 Yes. The reason it is not the default has mostly to do with size and number of additional jars required. Runtime performance has been roughly equivalent to the Javassist strategy in tests thusfar, but you will want to disable the automatic writing of class and source files to disk by setting the following system properties (which default to 'true' in the EclipseJDt strategy):
 
--Dma.glasnost.orika.writeSourceFiles=false -Dma.glasnost.orika.writeClassFiles=false
+`-Dma.glasnost.orika.writeSourceFiles=false -Dma.glasnost.orika.writeClassFiles=false`
 You will first need to make sure to include the 'orika-eclipse-tools' jar in your project's dependencies.
 
-    <dependency>
-      <groupId>ma.glasnost.orika</groupId>
-      <artifactId>orika-eclipse-tools</artifactId>
-      <version>1.2.0</version>
-    </dependency>
+      <dependency>
+        <groupId>ma.glasnost.orika</groupId>
+        <artifactId>orika-eclipse-tools</artifactId>
+        <version>1.2.0</version>
+      </dependency>
 To enable/specify this compiler strategy, the best option is to specify it in the configureFactoryBuilder method of your extension of ConfigurableMapper, like so:
 
-   public void configureFactoryBuilder(DefaultMapperFactory.Builder builder) {
-      builder.compilerStrategy(new EclipseJdtCompilerStrategy());
-   }
+     public void configureFactoryBuilder(DefaultMapperFactory.Builder builder) {
+        builder.compilerStrategy(new EclipseJdtCompilerStrategy());
+     }
 A less-preferable option is to specify the system property (as mentioned in the above question about debugging Orika)
