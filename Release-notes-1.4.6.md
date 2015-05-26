@@ -1,7 +1,8 @@
 # 1.4.6 Release
 
-This is bug fix release that come out with several pending fixes, many thanks to all contributors
-jad7, Emond Papegaaij, Leonard Brünings, Anton Gorenkov, flowenol, Muminur Choudhury
+This is a bug fix release including several fixes, many thanks to all contributors
+
+> jad7 Emond Papegaaij, Leonard Brünings, Anton Gorenkov, flowenol, Muminur Choudhury
 
 Fixes shipped within this release:
 
