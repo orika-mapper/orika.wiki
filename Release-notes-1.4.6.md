@@ -4,7 +4,7 @@ This is a bug fix release including several fixes, many thanks to all contributo
 
 > jad7 Emond Papegaaij, Leonard Brünings, Anton Gorenkov, flowenol, Muminur Choudhury
 
-Fixes shipped within this release:
+Fixes shipped:
 
 * Upgrade Javassist causing issues with java8
 * Nested Property causes NullPointerException in dest argument of
