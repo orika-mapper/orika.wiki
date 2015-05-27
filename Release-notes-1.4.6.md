@@ -9,7 +9,7 @@ Fixes shipped within this release:
 * Upgrade Javassist causing issues with java8
 * Nested Property causes NullPointerException in dest argument of
 shouldMap method.
-* Allow to specify values in Map collections not only with string keys
+* Allow to specify values in Map collections not only string keys
 * Fix for Issue 129 AdHoc Properties with only getter or setter
 * Remove unexpected runtime exception from paranamer
 * Adding support of SortedSet and SortedMap interfaces.
@@ -24,4 +24,4 @@ compatible with a type from the reference, favor the argument.
 * Fix bug in MappingContext, building Destination Name Path.
 * Make some API more flexible
 
-This make a place for a next release (1.5.0-beta1), which includes a fix for Converter API (and break it :() to include MappingContext into convert method. And add more supports for Java 8
+This make us close to next release (1.5.0-beta1), which includes a fix for the Converter API to include MappingContext into convert method. And add supports for Java 8.
