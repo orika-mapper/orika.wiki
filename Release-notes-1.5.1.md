@@ -2,7 +2,7 @@ Implemented enhancements:
 * 2017-02-18 13:33:08 Enhancement, Add BigInteger and Currency as Immutable types. Fixes [\#193](https://github.com/orika-mapper/orika/issues/193). Pull-Req.: [\#195](https://github.com/orika-mapper/orika/pull/195) By [@brabenetz](https://github.com/brabenetz)
 * 2017-02-08 21:33:35 Enhancement, mapping of package private classes + allow protected classes. Fixes [\#187](https://github.com/orika-mapper/orika/issues/187). Pull-Req.: [\#191](https://github.com/orika-mapper/orika/pull/191) By [@kirviq](https://github.com/kirviq)
 * 2017-01-05 05:40:54 Enhancement, Implement Support for mapping Sub-Types of Custom ObjectFactory. Fixes, [\#176](https://github.com/orika-mapper/orika/issues/176). Pull-Req.: [\#182](https://github.com/orika-mapper/orika/pull/182) By [@brabenetz](https://github.com/brabenetz)
-* 2016-12-25 22:09:43 Enhancement, Add default Mappings for java-8 date Api immutable classes. Fixes [\#170](https://github.com/orika-mapper/orika/issues/170) and #96 [\#96](https://github.com/orika-mapper/orika/issues/96). Pull-Req.: [\#178](https://github.com/orika-mapper/orika/pull/178) By [@brabenetz](https://github.com/brabenetz)
+* 2016-12-25 22:09:43 Enhancement, Add default Mappings for java-8 date Api immutable classes. Fixes [\#170](https://github.com/orika-mapper/orika/issues/170) and [\#96](https://github.com/orika-mapper/orika/issues/96). Pull-Req.: [\#178](https://github.com/orika-mapper/orika/pull/178) By [@brabenetz](https://github.com/brabenetz)
 * 2016-12-08 20:38:03 Enhancement, RegexPropertyResolver to allow regex expressions with more than one capture group. Pull-Req.: [\#165](https://github.com/orika-mapper/orika/pull/165) By [@Helmsdown](https://github.com/Helmsdown)
 
 Fixed bugs:
